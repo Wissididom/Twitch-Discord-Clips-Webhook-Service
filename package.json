@@ -13,7 +13,7 @@
   "author": "Wissididom",
   "license": "MIT",
   "dependencies": {
-    "discord.js": "^14.25.1",
+    "discord.js": "^14.28.1",
     "dotenv": "^17.2.3"
   },
   "devDependencies": {
